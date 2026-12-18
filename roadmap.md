@@ -8,3 +8,8 @@
 - [ ] Include partners in the English blueprint Word/PDF and export validation.
 - [ ] Check signed-in page, bilingual navigation and documents.
 - [ ] Apply required package security update.
+## Brochure workshop
+- [ ] Add confidential content/design editor and private image uploads.
+- [ ] Save drafts, restore versions and publish snapshots in Cloud.
+- [ ] Share vector layout between previews and two-page PDF exports.
+- [ ] Verify editing, persistence, publication, export and access protection.

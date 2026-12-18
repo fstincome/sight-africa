@@ -14,6 +14,31 @@ export type Database = {
   }
   public: {
     Tables: {
+      brochure_versions: {
+        Row: {
+          content: NonNullable<Json>
+          created_at: string
+          id: string
+          label: string
+          status: string
+        }
+        ComputedFields: never
+        Insert: {
+          content: NonNullable<Json>
+          created_at?: string
+          id?: string
+          label: string
+          status?: string
+        }
+        Update: {
+          content?: NonNullable<Json>
+          created_at?: string
+          id?: string
+          label?: string
+          status?: string
+        }
+        Relationships: []
+      }
       ecosystem_preparation: {
         Row: {
           owner: string

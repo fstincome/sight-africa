@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as BlueprintRouteImport } from './routes/blueprint'
+import { Route as BrochureRouteImport } from './routes/brochure'
 import { Route as EcosystemRouteImport } from './routes/ecosystem'
 import { Route as FinancialsRouteImport } from './routes/financials'
 import { Route as FutureProductsRouteImport } from './routes/future-products'
@@ -32,6 +33,11 @@ const IndexRoute = IndexRouteImport.update({
 const BlueprintRoute = BlueprintRouteImport.update({
   id: '/blueprint',
   path: '/blueprint',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BrochureRoute = BrochureRouteImport.update({
+  id: '/brochure',
+  path: '/brochure',
   getParentRoute: () => rootRouteImport,
 } as any)
 const EcosystemRoute = EcosystemRouteImport.update({
@@ -98,6 +104,7 @@ const Vision2036Route = Vision2036RouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/blueprint': typeof BlueprintRoute
+  '/brochure': typeof BrochureRoute
   '/ecosystem': typeof EcosystemRoute
   '/financials': typeof FinancialsRoute
   '/future-products': typeof FutureProductsRoute
@@ -114,6 +121,7 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/blueprint': typeof BlueprintRoute
+  '/brochure': typeof BrochureRoute
   '/ecosystem': typeof EcosystemRoute
   '/financials': typeof FinancialsRoute
   '/future-products': typeof FutureProductsRoute
@@ -131,6 +139,7 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/blueprint': typeof BlueprintRoute
+  '/brochure': typeof BrochureRoute
   '/ecosystem': typeof EcosystemRoute
   '/financials': typeof FinancialsRoute
   '/future-products': typeof FutureProductsRoute
@@ -149,6 +158,7 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/blueprint'
+    | '/brochure'
     | '/ecosystem'
     | '/financials'
     | '/future-products'
@@ -165,6 +175,7 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/blueprint'
+    | '/brochure'
     | '/ecosystem'
     | '/financials'
     | '/future-products'
@@ -181,6 +192,7 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/blueprint'
+    | '/brochure'
     | '/ecosystem'
     | '/financials'
     | '/future-products'
@@ -198,6 +210,7 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   BlueprintRoute: typeof BlueprintRoute
+  BrochureRoute: typeof BrochureRoute
   EcosystemRoute: typeof EcosystemRoute
   FinancialsRoute: typeof FinancialsRoute
   FutureProductsRoute: typeof FutureProductsRoute
@@ -226,6 +239,13 @@ declare module '@tanstack/react-router' {
       path: '/blueprint'
       fullPath: '/blueprint'
       preLoaderRoute: typeof BlueprintRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/brochure': {
+      id: '/brochure'
+      path: '/brochure'
+      fullPath: '/brochure'
+      preLoaderRoute: typeof BrochureRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/ecosystem': {
@@ -318,6 +338,7 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   BlueprintRoute: BlueprintRoute,
+  BrochureRoute: BrochureRoute,
   EcosystemRoute: EcosystemRoute,
   FinancialsRoute: FinancialsRoute,
   FutureProductsRoute: FutureProductsRoute,
