@@ -9,7 +9,8 @@
 - [ ] Check signed-in page, bilingual navigation and documents.
 - [ ] Apply required package security update.
 ## Brochure workshop
-- [ ] Add confidential content/design editor and private image uploads.
-- [ ] Save drafts, restore versions and publish snapshots in Cloud.
-- [ ] Share vector layout between previews and two-page PDF exports.
-- [ ] Verify editing, persistence, publication, export and access protection.
+- [x] Add confidential content/design editor and private image uploads.
+- [x] Save drafts, restore versions and publish snapshots in Cloud.
+- [x] Share vector layout between previews and two-page PDF exports.
+- [x] Verify editing, persistence, publication, export and signed-out workshop access locally.
+- [ ] Verify confidential static document protection on the deployed host; the sandbox dev server serves static public files outside the app gate.

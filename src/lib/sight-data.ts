@@ -24,6 +24,7 @@ export const NAV = [
   { to: "/ecosystem", label: "Ecosystem" },
   { to: "/partners", label: "Partners" },
   { to: "/preparation", label: "Commercial preparation" },
+  { to: "/brochure", label: "Brochure studio" },
 ] as const;
 
 // Grouped navigation (every NAV entry appears exactly once)
@@ -54,6 +55,7 @@ export const NAV_GROUPS = [
       { to: "/ecosystem", label: "Ecosystem", note: "Group · Infra · Platforms · Voice" },
       { to: "/partners", label: "Partners", note: "Potential partners per project" },
       { to: "/preparation", label: "Commercial preparation", note: "Owners, stages and deadlines" },
+      { to: "/brochure", label: "Brochure studio", note: "Six panels, versions and PDF export" },
     ],
   },
 ] as const;

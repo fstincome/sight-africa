@@ -3,6 +3,8 @@
 
 export const dict: Record<string, string> = {
   "Commercial preparation": "Préparation commerciale",
+  "Brochure studio": "Atelier Brochure",
+  "Six panels, versions and PDF export": "Six volets, versions et export PDF",
   "Owners, stages and deadlines": "Responsables, étapes et échéances",
   // === NAV ===
   "Overview": "Aperçu",

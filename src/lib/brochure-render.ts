@@ -4,7 +4,7 @@ const W=841.89,H=595.276;
 type Shape = {kind:'rect';x:number;y:number;w:number;h:number;color:string}|{kind:'circle';x:number;y:number;r:number;color:string}|{kind:'text';x:number;y:number;text:string;size:number;color:string;bold:boolean}|{kind:'image';x:number;y:number;w:number;h:number;src:string};
 export type RenderedBrochure={svgs:string[];pdf:Uint8Array;warnings:string[]};
 function escape(s:string){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
-function printable(s:string){return s.replace(/\r/g,'').replace(/[^\x20-\x7e\u00a0-\u00ff\u2013\u2014\u2018\u2019\u201c\u201d\u2022\u2026\n]/g,'');}
+function printable(s:string){return s.replace(/\r/g,'').replace(/[^\x20-\x7e\u00a0-\u00ff\u0152\u0153\u2013\u2014\u2018\u2019\u201c\u201d\u2022\u2026\n]/g,'');}
 function color(hex:string){return rgb(parseInt(hex.slice(1,3),16)/255,parseInt(hex.slice(3,5),16)/255,parseInt(hex.slice(5,7),16)/255);}
 async function crop(src:string,w:number,h:number,x=50,y=50,contain=false,light=false){
  const response=await fetch(src); if(!response.ok)throw new Error('Une photo ne peut pas être chargée. Rechargez la version ou remplacez-la.');
